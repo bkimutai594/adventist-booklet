@@ -1,7 +1,16 @@
 # Adventist Booklet
 
-Adventist Booklet is a structured, open-source project for building a mobile and web reading
-experience for Bible texts, hymns, lessons, devotionals, books, and topics.
+An offline-ready booklet and study reader bringing together Bibles (multi-language), hymns,
+Sabbath School lessons, devotionals, books, and Bible topics.
+
+## Modules
+
+- **Bibles:** Multi-language scripture verses indexed by book, chapter, and verse
+- **Hymns:** Hymnal index with search by number, title, and lyrics
+- **Lessons:** Quarterly Sabbath School study guides by language and track
+- **Devotionals:** Daily readings keyed by `MM-DD`
+- **Books:** Chapters and section-anchored booklets
+- **Bible Topics:** Topical study guides linking scripture, books, and hymns
 
 The repository separates application code from content. This keeps editorial review, licensing,
 import tooling, and schema validation independent of the client implementation.
@@ -15,16 +24,30 @@ import tooling, and schema validation independent of the client implementation.
 - `docs/` - Architecture notes, licensing guidance, and roadmap.
 - `.github/workflows/` - Automated validation and CI checks.
 
-## Getting started
+## Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/bkimutai594/adventist-booklet.git
+   cd adventist-booklet
+   ```
+
+2. Create a local Python environment and install the validator:
+
+   ```bash
+   python3 -m venv .venv
+   .venv/bin/python -m pip install jsonschema
+   ```
+
+3. Validate sample content:
+
+   ```bash
+   .venv/bin/python scripts/check_formatting.py
+   .venv/bin/python scripts/validate_content.py
+   ```
 
 The client framework has not been selected. Application setup instructions will live in `app/README.md`.
-
-To validate sample content locally:
-
-```bash
-python3 -m pip install jsonschema
-python3 scripts/validate_content.py
-```
 
 ## Content licensing
 
