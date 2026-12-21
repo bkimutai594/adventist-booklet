@@ -78,3 +78,31 @@ node_modules/
 dist/
 .next/
 coverage/
+
+# Dependencies & build outputs
+build/
+.dart_tool/
+.flutter-plugins*
+.gradle/
+Pods/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+
+# Large data / media files
+*.sqlite
+*.db
+*.mp3
+*.wav
+*.pdf
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
