@@ -1,7 +1,17 @@
 # App
 
-The client implementation is intentionally not selected yet. Use this directory for the mobile,
-web, or cross-platform application chosen by the project maintainers.
+The client implementation uses Flutter.
 
 The app should consume only validated content from `content/sample-data/` during development and
 document its framework-specific setup here.
+
+## Getting started
+
+From this directory:
+
+```bash
+flutter pub get
+flutter run
+```
+
+Support contact actions are implemented in `lib/support_section.dart`.
