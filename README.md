@@ -69,6 +69,10 @@ Only add content that is public domain, openly licensed, or covered by documente
 Do not place copyrighted text, translations, hymns, or books into the repository without the
 appropriate rights and attribution. See `docs/licensing-checklist.md`.
 
+## Support
+
+Support contact options are available in [`docs/support.md`](docs/support.md).
+
 ## Contributing
 
 1. Use a content schema for every importable content type.
