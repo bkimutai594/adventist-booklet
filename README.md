@@ -49,6 +49,20 @@ import tooling, and schema validation independent of the client implementation.
 
 The client framework has not been selected. Application setup instructions will live in `app/README.md`.
 
+### First Git Commands to Publish
+
+For a new local checkout that is not yet connected to GitHub, create an empty repository on
+GitHub without initializing a conflicting README, then run:
+
+```bash
+git init
+git add .
+git commit -m "chore: initial repository layout for adventist booklet app"
+git branch -M main
+git remote add origin https://github.com/bkimutai594/adventist-booklet.git
+git push -u origin main
+```
+
 ## Content licensing
 
 Only add content that is public domain, openly licensed, or covered by documented permission.
