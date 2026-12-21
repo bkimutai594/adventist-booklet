@@ -1,0 +1,9 @@
+[
+  {
+    "id": "sample-lesson",
+    "title": "Welcome to the Journey",
+    "date": "2026-01-01",
+    "license": "Original sample text",
+    "sections": ["Purpose", "Reflection", "Community"]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/topics.schema.json",
+  "title": "Topics",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "license"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {"type": "string", "minLength": 1},
+      "title": {"type": "string", "minLength": 1},
+      "license": {"type": "string", "minLength": 1},
+      "summary": {"type": "string"},
+      "references": {"type": "array", "items": {"type": "string"}}
+    }
+  }
+}

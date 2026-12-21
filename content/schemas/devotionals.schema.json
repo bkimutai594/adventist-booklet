@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/devotionals.schema.json",
+  "title": "Devotionals",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "date", "license"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {"type": "string", "minLength": 1},
+      "title": {"type": "string", "minLength": 1},
+      "date": {"type": "string", "format": "date"},
+      "license": {"type": "string", "minLength": 1},
+      "body": {"type": "string"}
+    }
+  }
+}

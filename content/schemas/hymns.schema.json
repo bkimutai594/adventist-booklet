@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/hymns.schema.json",
+  "title": "Hymns",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "license"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {"type": "string", "minLength": 1},
+      "title": {"type": "string", "minLength": 1},
+      "license": {"type": "string", "minLength": 1},
+      "lyrics": {"type": "array", "items": {"type": "string"}}
+    }
+  }
+}
