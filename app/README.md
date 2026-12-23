@@ -40,6 +40,10 @@ The Sabbath sermons section includes 52 original 2027 topics, readings, and
 explanations in English and Kiswahili. Run `python3 scripts/build_sermons.py`
 to regenerate it; see [`../docs/sermons.md`](../docs/sermons.md).
 
+The prayer guide contains ten original prayers and displays each complete
+referenced passage from the selected English or Kiswahili Bible. See
+[`../docs/prayers.md`](../docs/prayers.md).
+
 The donation form in `lib/donation_section.dart` accepts a positive KES amount, a Kenyan payer
 number, and M-Pesa or Airtel Money selection. It does not initiate a payment yet. To send real
 payment prompts, configure approved merchant accounts and a secure backend that integrates each

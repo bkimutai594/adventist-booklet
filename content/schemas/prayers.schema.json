@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/prayers.schema.json",
+  "title": "Ten-Day Prayer Guide",
+  "type": "object",
+  "required": ["id", "title", "days", "license"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "title": {"$ref": "#/$defs/translations"},
+    "days": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["day", "heading", "reading", "prayer"],
+        "additionalProperties": false,
+        "properties": {
+          "day": {"type": "integer", "minimum": 1, "maximum": 10},
+          "heading": {"$ref": "#/$defs/translations"},
+          "reading": {
+            "type": "object",
+            "required": ["book_id", "chapter", "start_verse", "end_verse"],
+            "additionalProperties": false,
+            "properties": {
+              "book_id": {"type": "string", "minLength": 3, "maxLength": 3},
+              "chapter": {"type": "integer", "minimum": 1},
+              "start_verse": {"type": "integer", "minimum": 1},
+              "end_verse": {"type": "integer", "minimum": 1}
+            }
+          },
+          "prayer": {"$ref": "#/$defs/translations"}
+        }
+      }
+    },
+    "license": {"type": "string", "minLength": 1}
+  },
+  "$defs": {
+    "translations": {
+      "type": "object",
+      "required": ["en", "sw"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {"type": "string", "minLength": 1},
+        "sw": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

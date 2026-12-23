@@ -1,0 +1,130 @@
+{
+  "id": "ten-day-prayer-guide",
+  "title": {
+    "en": "Ten Days of Prayer",
+    "sw": "Siku Kumi za Maombi"
+  },
+  "days": [
+    {
+      "day": 1,
+      "heading": {
+        "en": "Begin with God's Presence",
+        "sw": "Anza kwa Uwepo wa Mungu"
+      },
+      "reading": {"book_id": "PSA", "chapter": 23, "start_verse": 1, "end_verse": 6},
+      "prayer": {
+        "en": "God our Shepherd, lead us into the rest and guidance we need today. When the path feels uncertain, help us remember that we are not abandoned. Provide what is needed, restore those who are weary, and teach us to care for one another as people who have received your care. Amen.",
+        "sw": "Mungu Mchungaji wetu, utuongoze kwenye pumziko na mwongozo tunaohitaji leo. Njia inapokuwa ngumu kuelewa, utusaidie kukumbuka kuwa hatujaachwa. Toa mahitaji yetu, uwatie nguvu waliochoka, na utufundishe kujali wengine kama watu waliopokea utunzaji wako. Amina."
+      }
+    },
+    {
+      "day": 2,
+      "heading": {
+        "en": "Bring Your Needs Honestly",
+        "sw": "Eleza Mahitaji Yako kwa Uaminifu"
+      },
+      "reading": {"book_id": "MAT", "chapter": 6, "start_verse": 9, "end_verse": 13},
+      "prayer": {
+        "en": "Father in heaven, teach us to honor your name and seek your loving purposes. Give us what we need for this day, forgive us, and help us extend forgiveness wisely to others. Guide us away from choices that harm, and deliver us from evil. Make our daily lives reflect your kingdom. Amen.",
+        "sw": "Baba yetu uliye mbinguni, tufundishe kuliheshimu jina lako na kutafuta makusudi yako ya upendo. Utupe mahitaji ya leo, utusamehe, na utusaidie kuwasamehe wengine kwa hekima. Utuongoze mbali na maamuzi yenye madhara na utuokoe na uovu. Maisha yetu ya kila siku yaonyeshe ufalme wako. Amina."
+      }
+    },
+    {
+      "day": 3,
+      "heading": {
+        "en": "Remain in Love",
+        "sw": "Kaeni Katika Upendo"
+      },
+      "reading": {"book_id": "JHN", "chapter": 15, "start_verse": 1, "end_verse": 8},
+      "prayer": {
+        "en": "Jesus, keep our lives rooted in you. Prune what keeps us from love, patience, and truth, and grow in us the fruit that serves others. When we feel unproductive or discouraged, remind us that lasting goodness grows from staying close to you. Amen.",
+        "sw": "Yesu, yaweke maisha yetu ndani yako. Ondoa yanayotuzuia kupenda, kuwa na subira, na kusema kweli; ukakuze ndani yetu matunda yanayowahudumia wengine. Tunapokata tamaa au kuhisi hatufanyi vya kutosha, tukumbushe kuwa wema wa kudumu hukua tunapokaa karibu nawe. Amina."
+      }
+    },
+    {
+      "day": 4,
+      "heading": {
+        "en": "Peace in Anxious Moments",
+        "sw": "Amani Wakati wa Wasiwasi"
+      },
+      "reading": {"book_id": "PHP", "chapter": 4, "start_verse": 6, "end_verse": 9},
+      "prayer": {
+        "en": "God of peace, we bring you the concerns we cannot solve alone. Help us ask for support, notice what is true and good, and take one wise step at a time. Let your peace steady our hearts without making us ignore real needs or the people who need our care. Amen.",
+        "sw": "Mungu wa amani, tunakuletea mahangaiko tusiyoweza kutatua peke yetu. Tusaidie kuomba msaada, kutambua yaliyo ya kweli na mema, na kuchukua hatua moja yenye hekima kwa wakati mmoja. Amani yako iutie mioyo yetu nguvu bila kutufanya tupuuze mahitaji halisi au watu wanaohitaji utunzaji wetu. Amina."
+      }
+    },
+    {
+      "day": 5,
+      "heading": {
+        "en": "Ask for a Renewed Heart",
+        "sw": "Omba Moyo Ufanywe Upya"
+      },
+      "reading": {"book_id": "PSA", "chapter": 51, "start_verse": 10, "end_verse": 12},
+      "prayer": {
+        "en": "Merciful God, create in us clean hearts and renew steady spirits within us. Give us courage to admit where we have caused harm, humility to make amends, and hope to choose a better way. Restore the joy of walking with you and make us willing to serve. Amen.",
+        "sw": "Mungu mwenye rehema, uumbe ndani yetu mioyo safi na kufanya upya roho zilizo imara. Utupe ujasiri wa kukiri tuliposababisha madhara, unyenyekevu wa kurekebisha tuliyoharibu, na tumaini la kuchagua njia bora. Urejeshe furaha ya kutembea nawe na utufanye tayari kutumikia. Amina."
+      }
+    },
+    {
+      "day": 6,
+      "heading": {
+        "en": "Rest for the Weary",
+        "sw": "Pumziko kwa Waliochoka"
+      },
+      "reading": {"book_id": "MAT", "chapter": 11, "start_verse": 28, "end_verse": 30},
+      "prayer": {
+        "en": "Jesus, we bring you the burdens that have become too heavy. Show us which loads we can set down, where we need help, and how to receive rest without shame. Teach us your gentle way and make us gentle toward those who are carrying more than we can see. Amen.",
+        "sw": "Yesu, tunakuletea mizigo iliyokuwa mizito mno. Tuonyeshe mizigo gani tunaweza kuiweka chini, mahali tunapohitaji msaada, na jinsi ya kupumzika bila kuona aibu. Tufundishe njia yako ya upole na utufanye tuwe wapole kwa wanaobeba mizigo tusiyoiona. Amina."
+      }
+    },
+    {
+      "day": 7,
+      "heading": {
+        "en": "Wisdom for the Next Step",
+        "sw": "Hekima kwa Hatua Inayofuata"
+      },
+      "reading": {"book_id": "JAS", "chapter": 1, "start_verse": 5, "end_verse": 8},
+      "prayer": {
+        "en": "God who gives wisdom, guide us when choices are difficult and the outcome is unclear. Help us seek sound counsel, examine our motives, and act with integrity. Keep us from being pulled between fear and selfishness; strengthen us to take the next faithful step. Amen.",
+        "sw": "Mungu utoaye hekima, utuongoze maamuzi yanapokuwa magumu na matokeo hayajulikani. Tusaidie kutafuta ushauri mzuri, kuchunguza nia zetu, na kutenda kwa uadilifu. Usituache tukivutwa kati ya hofu na ubinafsi; ututie nguvu kuchukua hatua inayofuata kwa uaminifu. Amina."
+      }
+    },
+    {
+      "day": 8,
+      "heading": {
+        "en": "Secure in God's Love",
+        "sw": "Salama Katika Upendo wa Mungu"
+      },
+      "reading": {"book_id": "ROM", "chapter": 8, "start_verse": 31, "end_verse": 39},
+      "prayer": {
+        "en": "God of steadfast love, meet those facing grief, danger, illness, or loneliness. Remind us that hardship is not proof that we are abandoned. Help our community become a source of practical care, patient listening, and courage rooted in your love. Amen.",
+        "sw": "Mungu wa upendo wa kudumu, uwafikie wanaokabili maombolezo, hatari, ugonjwa, au upweke. Tukumbushe kuwa shida si ushahidi kwamba tumeachwa. Ulifanye jumuiya yetu kuwa chanzo cha msaada wa vitendo, kusikiliza kwa subira, na ujasiri unaotokana na upendo wako. Amina."
+      }
+    },
+    {
+      "day": 9,
+      "heading": {
+        "en": "Give Thanks and Keep Doing Good",
+        "sw": "Shukuru na Uendelee Kutenda Mema"
+      },
+      "reading": {"book_id": "1TH", "chapter": 5, "start_verse": 16, "end_verse": 24},
+      "prayer": {
+        "en": "Faithful God, help us give thanks without pretending that pain is good. Keep us prayerful, thoughtful, and ready to encourage one another. Show us what is good, help us turn away from harm, and complete the good work you are growing in us. Amen.",
+        "sw": "Mungu mwaminifu, tusaidie kushukuru bila kujifanya kuwa maumivu ni mema. Utufanye watu wa maombi, tafakari, na kutiana moyo. Tuonyeshe lililo jema, utusaidie kuacha madhara, na ukamilishe kazi njema unayoikuza ndani yetu. Amina."
+      }
+    },
+    {
+      "day": 10,
+      "heading": {
+        "en": "Pray for One Another",
+        "sw": "Ombeana"
+      },
+      "reading": {"book_id": "EPH", "chapter": 6, "start_verse": 18, "end_verse": 20},
+      "prayer": {
+        "en": "God who hears prayer, teach us to pray with care for people near and far. Give courage to those who speak for truth, comfort to those in hardship, and wisdom to those making difficult decisions. Make us an alert and compassionate community, willing both to pray and to act. Amen.",
+        "sw": "Mungu usikiaye maombi, tufundishe kuwaombea kwa kujali watu walio karibu na walio mbali. Uwepe ujasiri wanaotetea ukweli, faraja walio katika shida, na hekima wanaofanya maamuzi magumu. Utufanye jumuiya makini na yenye huruma, iliyo tayari kuomba na kutenda. Amina."
+      }
+    }
+  ],
+  "license": "Original prayers by Adventist Booklet contributors; Bible text is read from the bundled licensed Bible editions."
+}

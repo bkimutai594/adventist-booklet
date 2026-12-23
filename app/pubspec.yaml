@@ -22,4 +22,5 @@ flutter:
     - assets/devotionals/
     - assets/hymns/
     - assets/lessons/
+    - assets/prayers/
     - assets/sermons/

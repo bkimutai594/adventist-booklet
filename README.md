@@ -12,6 +12,8 @@ Sabbath School lessons, devotionals, books, and Bible topics.
   Q1 2027 is available in English and Kiswahili, with Nandi translation pending.
 - **Devotionals:** Daily Bible readings, explanations, reflection questions, and
   prayers for every day of 2027 in English and Kiswahili.
+- **Prayer guide:** Ten days of original bilingual prayers with full Bible
+  passages displayed from the bundled English and Kiswahili editions.
 - **Sabbath sermons:** 52 original 2027 sermon topics with Bible readings and
   explanations in English and Kiswahili.
 - **Hymns:** Source-linked directory for traditional and current English, Nandi,

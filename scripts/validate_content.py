@@ -14,6 +14,7 @@ LESSON_ASSET_DIR = ROOT / "app" / "assets" / "lessons"
 HYMN_CATALOG = ROOT / "app" / "assets" / "hymns" / "catalog.json"
 DEVOTIONAL_YEAR = ROOT / "app" / "assets" / "devotionals" / "2027.json"
 SERMON_YEAR = ROOT / "app" / "assets" / "sermons" / "2027.json"
+PRAYER_GUIDE = ROOT / "app" / "assets" / "prayers" / "ten-day.json"
 READING_REFERENCE = re.compile(
     r"^(?P<book>.+?)\s+(?P<chapter>\d+):(?P<first>\d+)-(?P<last>\d+)$"
 )
@@ -110,6 +111,65 @@ def validate_sermon_dates(data_path: Path, data: dict, failures: list[str]) -> N
                 f"{data_path.relative_to(ROOT)}: sermons.{index}.date: "
                 "sermon dates must be weekly Sabbaths"
             )
+
+
+def validate_prayer_readings(
+    data_path: Path, data: dict, failures: list[str]
+) -> None:
+    days = data.get("days")
+    if not isinstance(days, list):
+        return
+    for language in ("en", "sw"):
+        bible_path = ROOT / "app" / "assets" / "bibles" / f"{language}.json"
+        if not bible_path.exists():
+            continue
+        with bible_path.open("r", encoding="utf-8") as bible_file:
+            bible = json.load(bible_file)
+        books = {
+            book["id"]: book
+            for book in bible.get("books", [])
+            if isinstance(book, dict) and isinstance(book.get("id"), str)
+        }
+        for index, day in enumerate(days):
+            if not isinstance(day, dict) or not isinstance(day.get("reading"), dict):
+                continue
+            reading = day["reading"]
+            location = f"{data_path.relative_to(ROOT)}: days.{index}.reading"
+            book = books.get(reading.get("book_id"))
+            if book is None:
+                failures.append(
+                    f"{location}: unknown {language} book {reading.get('book_id')!r}"
+                )
+                continue
+            chapters = book.get("chapters", [])
+            chapter_number = reading.get("chapter")
+            if (
+                not isinstance(chapter_number, int)
+                or chapter_number < 1
+                or chapter_number > len(chapters)
+            ):
+                failures.append(
+                    f"{location}: invalid chapter {chapter_number!r} in {book['name']}"
+                )
+                continue
+            chapter = chapters[chapter_number - 1]
+            verse_numbers = {
+                verse.get("number")
+                for verse in chapter.get("verses", [])
+                if isinstance(verse, dict)
+            }
+            first = reading.get("start_verse")
+            last = reading.get("end_verse")
+            if (
+                not isinstance(first, int)
+                or not isinstance(last, int)
+                or first > last
+                or any(number not in verse_numbers for number in range(first, last + 1))
+            ):
+                failures.append(
+                    f"{location}: invalid {language} verse range "
+                    f"{first!r}-{last!r} in {book['name']} {chapter_number}"
+                )
 
 
 def _is_leap_year(year: object) -> bool:
@@ -242,6 +302,17 @@ def main() -> int:
         if isinstance(sermons, dict):
             validate_sermon_dates(SERMON_YEAR, sermons, failures)
             validate_reading_references(SERMON_YEAR, sermons, failures)
+
+    if PRAYER_GUIDE.exists():
+        validate_file(
+            SCHEMA_DIR / "prayers.schema.json",
+            PRAYER_GUIDE,
+            failures,
+        )
+        with PRAYER_GUIDE.open("r", encoding="utf-8") as prayer_file:
+            prayers = json.load(prayer_file)
+        if isinstance(prayers, dict):
+            validate_prayer_readings(PRAYER_GUIDE, prayers, failures)
 
     if failures:
         print("Content validation failed:")
