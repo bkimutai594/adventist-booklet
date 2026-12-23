@@ -1,8 +1,20 @@
 [
   {
-    "id": "sample-english",
-    "name": "Sample English Text",
+    "id": "web",
+    "name": "World English Bible (WEB)",
     "language": "en",
-    "license": "Original sample text"
+    "license": "Public domain; WEB is a trademark of eBible.org."
+  },
+  {
+    "id": "swahili-bible-edition",
+    "name": "Swahili Bible Edition",
+    "language": "sw",
+    "license": "MIT, as declared by the upstream repository."
+  },
+  {
+    "id": "niq-nfb",
+    "name": "Nandi Bible (NIQNFB)",
+    "language": "niq",
+    "license": "Pending written permission; scripture text is not included."
   }
 ]

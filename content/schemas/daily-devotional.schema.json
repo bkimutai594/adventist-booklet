@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/daily-devotional.schema.json",
+  "title": "Daily Devotional Year",
+  "type": "object",
+  "required": ["year", "title", "days", "license"],
+  "additionalProperties": false,
+  "properties": {
+    "year": {"type": "integer", "minimum": 1900},
+    "title": {
+      "type": "object",
+      "required": ["en", "sw"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {"type": "string", "minLength": 1},
+        "sw": {"type": "string", "minLength": 1}
+      }
+    },
+    "days": {
+      "type": "array",
+      "minItems": 365,
+      "maxItems": 365,
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "heading", "reading", "explanation", "reflection", "prayer"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "date": {"type": "string", "format": "date"},
+          "heading": {"$ref": "#/$defs/translations"},
+          "reading": {"$ref": "#/$defs/translations"},
+          "explanation": {"$ref": "#/$defs/translations"},
+          "reflection": {"$ref": "#/$defs/translations"},
+          "prayer": {"$ref": "#/$defs/translations"}
+        }
+      }
+    },
+    "license": {"type": "string", "minLength": 1}
+  },
+  "$defs": {
+    "translations": {
+      "type": "object",
+      "required": ["en", "sw"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {"type": "string", "minLength": 1},
+        "sw": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

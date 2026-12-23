@@ -1,0 +1,59 @@
+{
+  "notice": "External source links only. No hymn numbers, lyrics, or locally verified catalog entries have been imported. Website availability does not grant permission to copy or redistribute hymn lyrics.",
+  "collections": [
+    {
+      "id": "traditional-english",
+      "name": "Traditional English Hymns",
+      "language": "en",
+      "availability": "External source browsing only; no local hymn index."
+    },
+    {
+      "id": "current-english",
+      "name": "Latest English Hymns",
+      "language": "en",
+      "availability": "External source browsing only; no local hymn index."
+    },
+    {
+      "id": "nandi",
+      "name": "Nandi Hymns",
+      "language": "niq",
+      "availability": "No verified Nandi hymn catalog or reuse permission supplied."
+    },
+    {
+      "id": "kiswahili",
+      "name": "Nyimbo za Kiswahili",
+      "language": "sw",
+      "availability": "External source browsing only; no local hymn index."
+    },
+    {
+      "id": "tienwogikab-kalenjin",
+      "name": "Tienwogikab Kalenjin",
+      "language": "kln",
+      "availability": "No verified Tienwogikab Kalenjin catalog or reuse permission supplied."
+    },
+    {
+      "id": "luo",
+      "name": "Luo Hymns",
+      "language": "luo",
+      "availability": "External source browsing only; no local hymn index."
+    },
+    {
+      "id": "chinese",
+      "name": "中文圣诗 / Chinese Hymns",
+      "language": "zh",
+      "availability": "External source browsing only; no local hymn index."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hymnary",
+      "name": "Hymnary.org",
+      "url": "https://hymnary.org/"
+    },
+    {
+      "id": "adventbuddy",
+      "name": "AdventBuddy Hymnals",
+      "url": "https://adventbuddy.com/features/hymnals"
+    }
+  ]
+}

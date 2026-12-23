@@ -5,9 +5,18 @@ Sabbath School lessons, devotionals, books, and Bible topics.
 
 ## Modules
 
-- **Bibles:** Multi-language scripture verses indexed by book, chapter, and verse
+- **Bibles:** English and Kiswahili scripture in a chapter-and-verse reader; Nandi
+  (`niq`, NIQNFB) is awaiting permission before its text can be included.
 - **Hymns:** Hymnal index with search by number, title, and lyrics
-- **Lessons:** Quarterly Sabbath School study guides by language and track
+- **Lessons:** Quarterly Sabbath School studies for adults, youth, and children;
+  Q1 2027 is available in English and Kiswahili, with Nandi translation pending.
+- **Devotionals:** Daily Bible readings, explanations, reflection questions, and
+  prayers for every day of 2027 in English and Kiswahili.
+- **Sabbath sermons:** 52 original 2027 sermon topics with Bible readings and
+  explanations in English and Kiswahili.
+- **Hymns:** Source-linked directory for traditional and current English, Nandi,
+  Kiswahili, Tienwogikab Kalenjin, Luo, and Chinese collections. Lyrics and hymn
+  numbers are not copied pending authorized, verifiable sources.
 - **Devotionals:** Daily readings keyed by `MM-DD`
 - **Books:** Chapters and section-anchored booklets
 - **Bible Topics:** Topical study guides linking scripture, books, and hymns
@@ -15,11 +24,16 @@ Sabbath School lessons, devotionals, books, and Bible topics.
 The repository separates application code from content. This keeps editorial review, licensing,
 import tooling, and schema validation independent of the client implementation.
 
+Bible editions, source licenses, and the reproducible import process are documented in
+[`docs/bible-content.md`](docs/bible-content.md). The app identifies the developer as Brian Kimutai.
+
 ## Repository layout
 
 - `app/` - Mobile/web client application.
 - `content/schemas/` - JSON schemas for all supported content types.
 - `content/sample-data/` - Small, original sample records for local development and tests.
+- `app/assets/` - Validated, bundled Bible, quarterly, devotional, and sermon content,
+  plus the source-linked hymn collection directory.
 - `scripts/` - Importers, converters, and validation utilities.
 - `docs/` - Architecture notes, licensing guidance, and roadmap.
 - `.github/workflows/` - Automated validation and CI checks.

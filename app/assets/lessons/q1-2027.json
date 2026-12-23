@@ -1,0 +1,221 @@
+{
+  "id": "q1-2027-mark",
+  "year": 2027,
+  "quarter": 1,
+  "title": {
+    "en": "Walking with Jesus in Mark",
+    "sw": "Kutembea na Yesu katika Injili ya Marko"
+  },
+  "reading_schedule": [
+    {
+      "week": 1,
+      "date": "2027-01-02",
+      "title": {"en": "A New Beginning", "sw": "Mwanzo Mpya"},
+      "readings": {"en": ["Mark 1:1-20"], "sw": ["Marko 1:1-20"]}
+    },
+    {
+      "week": 2,
+      "date": "2027-01-09",
+      "title": {"en": "Jesus Welcomes and Heals", "sw": "Yesu Anakaribisha na Kuponya"},
+      "readings": {
+        "en": ["Mark 1:21-45", "Mark 2:1-12"],
+        "sw": ["Marko 1:21-45", "Marko 2:1-12"]
+      }
+    },
+    {
+      "week": 3,
+      "date": "2027-01-16",
+      "title": {"en": "The Kingdom Grows", "sw": "Ufalme wa Mungu Unakua"},
+      "readings": {
+        "en": ["Mark 2:13-28", "Mark 3:1-19"],
+        "sw": ["Marko 2:13-28", "Marko 3:1-19"]
+      }
+    },
+    {
+      "week": 4,
+      "date": "2027-01-23",
+      "title": {"en": "Listening to Jesus", "sw": "Kumsikiliza Yesu"},
+      "readings": {"en": ["Mark 3:20-35", "Mark 4:1-34"], "sw": ["Marko 3:20-35", "Marko 4:1-34"]}
+    },
+    {
+      "week": 5,
+      "date": "2027-01-30",
+      "title": {"en": "Jesus Brings Hope", "sw": "Yesu Analeta Tumaini"},
+      "readings": {
+        "en": ["Mark 4:35-41", "Mark 5:1-20"],
+        "sw": ["Marko 4:35-41", "Marko 5:1-20"]
+      }
+    },
+    {
+      "week": 6,
+      "date": "2027-02-06",
+      "title": {"en": "Compassion in Action", "sw": "Huruma kwa Vitendo"},
+      "readings": {
+        "en": ["Mark 5:21-43", "Mark 6:1-13"],
+        "sw": ["Marko 5:21-43", "Marko 6:1-13"]
+      }
+    },
+    {
+      "week": 7,
+      "date": "2027-02-13",
+      "title": {"en": "A Heart Ready to Learn", "sw": "Moyo Ulio Tayari Kujifunza"},
+      "readings": {
+        "en": ["Mark 6:14-56", "Mark 7:1-23"],
+        "sw": ["Marko 6:14-56", "Marko 7:1-23"]
+      }
+    },
+    {
+      "week": 8,
+      "date": "2027-02-20",
+      "title": {"en": "The Messiah and the Way of the Cross", "sw": "Masihi na Njia ya Msalaba"},
+      "readings": {
+        "en": ["Mark 7:24-37", "Mark 8:1-38"],
+        "sw": ["Marko 7:24-37", "Marko 8:1-38"]
+      }
+    },
+    {
+      "week": 9,
+      "date": "2027-02-27",
+      "title": {"en": "Faith that Serves", "sw": "Imani Inayotumika"},
+      "readings": {"en": ["Mark 9:1-50"], "sw": ["Marko 9:1-50"]}
+    },
+    {
+      "week": 10,
+      "date": "2027-03-06",
+      "title": {"en": "Greatness through Service", "sw": "Ukuu kwa Kutumikia"},
+      "readings": {"en": ["Mark 10:1-52"], "sw": ["Marko 10:1-52"]}
+    },
+    {
+      "week": 11,
+      "date": "2027-03-13",
+      "title": {"en": "Worship and Justice", "sw": "Ibada na Haki"},
+      "readings": {
+        "en": ["Mark 11:1-33", "Mark 12:1-44"],
+        "sw": ["Marko 11:1-33", "Marko 12:1-44"]
+      }
+    },
+    {
+      "week": 12,
+      "date": "2027-03-20",
+      "title": {"en": "Love in the Face of Suffering", "sw": "Upendo Katikati ya Mateso"},
+      "readings": {"en": ["Mark 13:1-37", "Mark 14:1-72"], "sw": ["Marko 13:1-37", "Marko 14:1-72"]}
+    },
+    {
+      "week": 13,
+      "date": "2027-03-27",
+      "title": {"en": "The Cross and the Resurrection", "sw": "Msalaba na Ufufuo"},
+      "readings": {"en": ["Mark 15:1-47", "Mark 16:1-20"], "sw": ["Marko 15:1-47", "Marko 16:1-20"]}
+    }
+  ],
+  "tracks": {
+    "adults": {
+      "label": {"en": "Adults", "sw": "Watu wazima"},
+      "weeks": {
+        "en": [
+          {"reflection": "What do Mark's opening words reveal about Jesus, and how will you respond to his call?", "activity": "Read the passage slowly and write one practical response to Jesus' call."},
+          {"reflection": "How do Jesus' healing and forgiveness shape the way you welcome people who feel excluded?", "activity": "Offer practical help or a listening ear to someone who may feel overlooked."},
+          {"reflection": "What do Jesus' actions teach about the kingdom of God and faithful Sabbath practice?", "activity": "Choose one way to make the Sabbath a blessing to another person."},
+          {"reflection": "Which details in the parables challenge you to hear and live out Jesus' teaching?", "activity": "Share one insight from the reading with a friend or family member."},
+          {"reflection": "Where do fear and hopelessness appear in these stories, and how does Jesus respond?", "activity": "Name one fear in prayer and take a wise step toward help or reconciliation."},
+          {"reflection": "What do the stories of healing and sending disciples teach about compassionate service?", "activity": "Plan one small act of service with someone in your community."},
+          {"reflection": "How does Jesus distinguish outward custom from a heart shaped by God's purposes?", "activity": "Review one habit and consider whether it expresses love and integrity."},
+          {"reflection": "What does Peter understand about Jesus, and what does he still need to learn about discipleship?", "activity": "Write down one cost and one hope involved in following Jesus."},
+          {"reflection": "How do humility, trust, and welcoming others appear in Mark 9?", "activity": "Make room this week for a person whose contribution is often missed."},
+          {"reflection": "How does Jesus redefine greatness, wealth, and leadership in Mark 10?", "activity": "Use a responsibility you hold to serve rather than seek recognition."},
+          {"reflection": "What do Jesus' teaching and the widow's gift show about worship, justice, and wholehearted love?", "activity": "Practice generosity in a way that respects another person's needs and dignity."},
+          {"reflection": "How can Jesus' call to watchfulness guide faithful living during uncertainty?", "activity": "Set aside time for prayer and check in on someone facing a difficult season."},
+          {"reflection": "What do the cross and resurrection reveal about Jesus, hope, and the community of faith?", "activity": "Share a message of hope rooted in the week's reading with someone."}
+        ],
+        "sw": [
+          {"reflection": "Maneno ya mwanzo ya Marko yanafunua nini kumhusu Yesu, na utaitikiaje wito wake?", "activity": "Soma kifungu polepole na uandike hatua moja ya kuitikia wito wa Yesu."},
+          {"reflection": "Uponyaji na msamaha wa Yesu vinakufundisha nini kuhusu kuwapokea wanaohisi kutengwa?", "activity": "Msaidie kwa vitendo au msikilize mtu anayeweza kuhisi kupuuzwa."},
+          {"reflection": "Matendo ya Yesu yanafundisha nini kuhusu ufalme wa Mungu na utunzaji wa Sabato?", "activity": "Chagua njia moja ya kuifanya Sabato iwe baraka kwa mtu mwingine."},
+          {"reflection": "Ni mambo gani katika mifano ya Yesu yanayokupa changamoto ya kusikia na kutenda mafundisho yake?", "activity": "Shiriki jambo moja ulilojifunza katika usomaji na rafiki au mwanafamilia."},
+          {"reflection": "Hofu na kukata tamaa vinaonekana wapi katika simulizi hizi, na Yesu anajibu vipi?", "activity": "Taja hofu moja katika maombi na uchukue hatua yenye busara ya kutafuta msaada au upatanisho."},
+          {"reflection": "Uponyaji na kutumwa kwa wanafunzi vinafundisha nini kuhusu huduma yenye huruma?", "activity": "Panga tendo moja dogo la huduma pamoja na mtu wa jumuiya yako."},
+          {"reflection": "Yesu anatofautishaje desturi za nje na moyo unaoongozwa na kusudi la Mungu?", "activity": "Tafakari tabia moja na kama inaonyesha upendo na uaminifu."},
+          {"reflection": "Petro anaelewa nini kumhusu Yesu, na bado anahitaji kujifunza nini kuhusu ufuasi?", "activity": "Andika gharama moja na tumaini moja la kumfuata Yesu."},
+          {"reflection": "Unyenyekevu, tumaini, na kuwapokea wengine vinaonekanaje katika Marko 9?", "activity": "Mpe nafasi mtu ambaye mchango wake mara nyingi hauonekani."},
+          {"reflection": "Yesu anafafanua upya vipi ukuu, mali, na uongozi katika Marko 10?", "activity": "Tumia jukumu ulilonalo kuwatumikia wengine badala ya kutafuta sifa."},
+          {"reflection": "Mafundisho ya Yesu na sadaka ya mjane vinaonyesha nini kuhusu ibada, haki, na upendo wa moyo wote?", "activity": "Toa kwa ukarimu huku ukiheshimu mahitaji na utu wa mwingine."},
+          {"reflection": "Wito wa Yesu wa kukesha unaweza kukuongozaje kuishi kwa uaminifu wakati wa kutokuwa na uhakika?", "activity": "Tenga muda wa maombi na umjulishe mtu anayepitia kipindi kigumu hali yake."},
+          {"reflection": "Msalaba na ufufuo vinafunua nini kuhusu Yesu, tumaini, na jumuiya ya waumini?", "activity": "Shiriki na mtu ujumbe wa tumaini unaotokana na usomaji wa wiki hii."}
+        ]
+      }
+    },
+    "youth": {
+      "label": {"en": "Youth", "sw": "Vijana"},
+      "weeks": {
+        "en": [
+          {"reflection": "What stands out to you about Jesus when he calls ordinary people to follow him?", "activity": "Write one question you would ask Jesus and discuss it with a trusted person."},
+          {"reflection": "How does Jesus treat people who are sick, judged, or left out?", "activity": "Invite someone into a conversation or activity this week."},
+          {"reflection": "What can you learn from Jesus when religious rules and human needs seem to conflict?", "activity": "Help make a group activity welcoming to everyone."},
+          {"reflection": "Which picture of growing faith in the parables feels closest to your experience?", "activity": "Choose one small habit that can help your faith grow."},
+          {"reflection": "What helps you turn to Jesus when you feel overwhelmed or afraid?", "activity": "Talk with a trusted adult about one worry and one helpful next step."},
+          {"reflection": "How can compassion become more than a feeling in your school or neighborhood?", "activity": "Join a friend in one helpful action for someone nearby."},
+          {"reflection": "Why does Jesus care about what is happening in a person's heart?", "activity": "Practice honesty in one situation where it would be easier to pretend."},
+          {"reflection": "What does Peter's story teach about getting something right and still needing to grow?", "activity": "Ask someone you trust for feedback on one choice you are making."},
+          {"reflection": "What does Jesus say about being important and welcoming people who are different?", "activity": "Give a teammate or classmate credit for something they did well."},
+          {"reflection": "Which kind of greatness matters to Jesus: being noticed or serving others?", "activity": "Do one useful task without posting it or asking for praise."},
+          {"reflection": "How can love for God and care for neighbors shape the choices you make?", "activity": "Show respect in one conversation where people disagree."},
+          {"reflection": "What can staying alert and faithful look like in your everyday life?", "activity": "Make a simple plan for prayer, rest, and encouraging a friend."},
+          {"reflection": "What gives the followers of Jesus hope after the events of the cross?", "activity": "Create or share a short message about hope and new beginnings."}
+        ],
+        "sw": [
+          {"reflection": "Ni jambo gani linakuvutia kuhusu Yesu anapowaita watu wa kawaida wamfuate?", "activity": "Andika swali moja ambalo ungemuuliza Yesu na ulizungumzie na mtu unayemwamini."},
+          {"reflection": "Yesu anawatendeaje wagonjwa, wanaohukumiwa, au wanaotengwa?", "activity": "Mwalike mtu kwenye mazungumzo au shughuli wiki hii."},
+          {"reflection": "Unaweza kujifunza nini kwa Yesu wakati sheria za kidini na mahitaji ya watu yanapoonekana kugongana?", "activity": "Saidia kufanya shughuli ya kikundi iwakaribishe wote."},
+          {"reflection": "Ni picha gani ya kukua kwa imani katika mifano ya Yesu inayofanana na maisha yako?", "activity": "Chagua tabia moja ndogo itakayosaidia imani yako kukua."},
+          {"reflection": "Ni nini kinachokusaidia kumgeukia Yesu unapohisi kulemewa au kuogopa?", "activity": "Zungumza na mtu mzima unayemwamini kuhusu wasiwasi mmoja na hatua moja ya msaada."},
+          {"reflection": "Huruma inaweza kuwa tendo gani shuleni au katika mtaa wako?", "activity": "Shirikiana na rafiki kufanya jambo moja la kumsaidia mtu aliye karibu."},
+          {"reflection": "Kwa nini Yesu anajali mambo yanayotokea moyoni mwa mtu?", "activity": "Chagua kuwa mkweli katika hali moja ambapo ingekuwa rahisi kujifanya."},
+          {"reflection": "Simulizi la Petro linafundisha nini kuhusu kuelewa jambo fulani na bado kuhitaji kukua?", "activity": "Mwombe mtu unayemwamini ushauri kuhusu uamuzi mmoja unaofanya."},
+          {"reflection": "Yesu anasema nini kuhusu kuwa muhimu na kuwapokea watu walio tofauti nasi?", "activity": "Msifie mwenzako kwa jambo zuri alilofanya."},
+          {"reflection": "Ni ukuu upi unaomfurahisha Yesu: kuonekana au kuwatumikia wengine?", "activity": "Fanya kazi moja ya kusaidia bila kuitangaza au kutafuta sifa."},
+          {"reflection": "Upendo kwa Mungu na kuwajali jirani vinawezaje kuongoza maamuzi yako?", "activity": "Onyesha heshima katika mazungumzo ambayo watu hawakubaliani."},
+          {"reflection": "Kukesha na kuwa mwaminifu kunaweza kumaanisha nini katika maisha yako ya kila siku?", "activity": "Panga muda wa maombi, mapumziko, na kumtia moyo rafiki."},
+          {"reflection": "Ni nini kinachowapa wafuasi wa Yesu tumaini baada ya matukio ya msalaba?", "activity": "Tengeneza au shiriki ujumbe mfupi kuhusu tumaini na mwanzo mpya."}
+        ]
+      }
+    },
+    "children": {
+      "label": {"en": "Children", "sw": "Watoto"},
+      "weeks": {
+        "en": [
+          {"reflection": "What did Jesus ask Simon and Andrew to do?", "activity": "Draw a path and write one kind thing you can do this week."},
+          {"reflection": "Who did Jesus help in this week's readings?", "activity": "Make a welcome card for someone in your family or class."},
+          {"reflection": "How did Jesus show that people matter more than arguments?", "activity": "Practice sharing and taking turns during one activity."},
+          {"reflection": "What helps a seed grow, and what helps us learn from Jesus?", "activity": "Plant a seed or draw one growing, then name one way to grow in kindness."},
+          {"reflection": "How did Jesus help people who were afraid or hurting?", "activity": "Tell a trusted adult one thing you worry about and ask them to pray with you."},
+          {"reflection": "What is one way Jesus' friends helped other people?", "activity": "Help with a simple task at home without being asked."},
+          {"reflection": "What matters to Jesus more than looking good on the outside?", "activity": "Choose one honest and kind action to do today."},
+          {"reflection": "Who did Peter say Jesus is, and what did Jesus teach about following him?", "activity": "Draw a picture of a time you can follow Jesus by helping someone."},
+          {"reflection": "What did Jesus teach about welcoming children and serving others?", "activity": "Invite someone to join your game or group."},
+          {"reflection": "How did Jesus show that a leader can serve?", "activity": "Choose one way to help your family or class this week."},
+          {"reflection": "What are two important ways Jesus taught people to love?", "activity": "Show love for God and another person through a kind action."},
+          {"reflection": "How can we remember Jesus and keep doing what is right?", "activity": "Make a small reminder card with one way to show love."},
+          {"reflection": "Why is the story of Jesus' resurrection good news?", "activity": "Share one hopeful thought from the reading with someone you love."}
+        ],
+        "sw": [
+          {"reflection": "Yesu aliwaomba Simoni na Andrea wafanye nini?", "activity": "Chora njia na uandike jambo moja la wema unaloweza kufanya wiki hii."},
+          {"reflection": "Yesu alimsaidia nani katika usomaji wa wiki hii?", "activity": "Tengeneza kadi ya kumkaribisha mtu wa familia au darasa lako."},
+          {"reflection": "Yesu alionyeshaje kwamba watu ni muhimu kuliko mabishano?", "activity": "Jizoeze kushirikiana na kusubiri zamu katika shughuli moja."},
+          {"reflection": "Mbegu hukua kwa msaada gani, na sisi hujifunza vipi kutoka kwa Yesu?", "activity": "Panda mbegu au chora mmea unaokua, kisha taja njia moja ya kukua katika wema."},
+          {"reflection": "Yesu aliwasaidiaje watu waliokuwa na hofu au maumivu?", "activity": "Mwambie mtu mzima unayemwamini jambo moja linalokuhangaisha na umwombe akuombee."},
+          {"reflection": "Marafiki wa Yesu waliwasaidiaje watu wengine?", "activity": "Saidia kufanya kazi rahisi nyumbani bila kuombwa."},
+          {"reflection": "Ni jambo gani muhimu kwa Yesu kuliko kuonekana mzuri kwa nje?", "activity": "Chagua tendo moja la uaminifu na wema ulifanye leo."},
+          {"reflection": "Petro alisema Yesu ni nani, na Yesu alifundisha nini kuhusu kumfuata?", "activity": "Chora picha ya wakati unapoweza kumfuata Yesu kwa kumsaidia mtu."},
+          {"reflection": "Yesu alifundisha nini kuhusu kuwapokea watoto na kuwatumikia wengine?", "activity": "Mwalike mtu ajiunge na mchezo au kikundi chako."},
+          {"reflection": "Yesu alionyeshaje kwamba kiongozi anaweza kutumikia?", "activity": "Chagua njia moja ya kusaidia familia au darasa lako wiki hii."},
+          {"reflection": "Ni njia zipi mbili muhimu za kumpenda Yesu alizofundisha?", "activity": "Onyesha upendo kwa Mungu na mtu mwingine kwa tendo la wema."},
+          {"reflection": "Tunawezaje kumkumbuka Yesu na kuendelea kufanya yaliyo mema?", "activity": "Tengeneza kadi ndogo ya kukukumbusha njia moja ya kuonyesha upendo."},
+          {"reflection": "Kwa nini ufufuo wa Yesu ni habari njema?", "activity": "Shiriki wazo moja la tumaini kutoka katika usomaji na mtu unayempenda."}
+        ]
+      }
+    }
+  },
+  "pending_languages": {
+    "niq": "Nandi lesson translation and permission are pending; no Nandi lesson text is included."
+  },
+  "license": "Original reading plan and study prompts for Adventist Booklet; Bible passage text is not reproduced."
+}

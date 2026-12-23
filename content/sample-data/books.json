@@ -1,9 +1,9 @@
 [
   {
-    "id": "sample-book",
-    "title": "Notes for a Faithful Community",
-    "author": "Adventist Booklet Contributors",
-    "license": "Original sample text",
-    "description": "A short placeholder record for local development."
+    "id": "bible",
+    "title": "Bible",
+    "author": "Various authors",
+    "license": "See each translation's source and license.",
+    "description": "Scripture reader with English and Kiswahili texts; Nandi is pending permission."
   }
 ]

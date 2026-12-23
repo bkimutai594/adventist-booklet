@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/sermon-year.schema.json",
+  "title": "Sabbath Sermon Year",
+  "type": "object",
+  "required": ["year", "title", "sermons", "license"],
+  "additionalProperties": false,
+  "properties": {
+    "year": {"type": "integer", "minimum": 1900},
+    "title": {"$ref": "#/$defs/translations"},
+    "sermons": {
+      "type": "array",
+      "minItems": 52,
+      "maxItems": 53,
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "title", "readings", "explanation"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "date": {"type": "string", "format": "date"},
+          "title": {"$ref": "#/$defs/translations"},
+          "readings": {
+            "type": "object",
+            "required": ["en", "sw"],
+            "additionalProperties": false,
+            "properties": {
+              "en": {"type": "string", "minLength": 1},
+              "sw": {"type": "string", "minLength": 1}
+            }
+          },
+          "explanation": {"$ref": "#/$defs/translations"}
+        }
+      }
+    },
+    "license": {"type": "string", "minLength": 1}
+  },
+  "$defs": {
+    "translations": {
+      "type": "object",
+      "required": ["en", "sw"],
+      "additionalProperties": false,
+      "properties": {
+        "en": {"type": "string", "minLength": 1},
+        "sw": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}
