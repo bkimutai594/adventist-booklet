@@ -1,0 +1,22 @@
+[build]
+  base = "app"
+  command = "FLUTTER_SDK=\"$(mktemp -d)\" && git clone --depth 1 --branch 3.50.4 https://github.com/flutter/flutter.git \"$FLUTTER_SDK\" && \"$FLUTTER_SDK/bin/flutter\" config --no-analytics && \"$FLUTTER_SDK/bin/flutter\" create . --platforms web && \"$FLUTTER_SDK/bin/flutter\" pub get && \"$FLUTTER_SDK/bin/flutter\" build web --release"
+  publish = "build/web"
+
+[build.environment]
+  FLUTTER_SUPPRESS_ANALYTICS = "true"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"

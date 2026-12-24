@@ -63,7 +63,14 @@ Bible editions, source licenses, and the reproducible import process are documen
    .venv/bin/python scripts/validate_content.py
    ```
 
-The client framework has not been selected. Application setup instructions will live in `app/README.md`.
+## Deployment
+
+The Flutter client can be deployed to Netlify using the repository-root `netlify.toml`.
+Netlify builds from `app/` with Flutter 3.50.4, generates the Flutter web scaffold, and
+publishes `app/build/web`.
+The app is currently an offline, bundled-content client: the Python scripts validate and
+prepare content but do not provide a runtime API backend. No API routes or application
+environment variables are required for deployment.
 
 ### First Git Commands to Publish
 
