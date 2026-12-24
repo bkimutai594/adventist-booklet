@@ -53,7 +53,7 @@ Bible editions, source licenses, and the reproducible import process are documen
 
    ```bash
    python3 -m venv .venv
-   .venv/bin/python -m pip install jsonschema
+   .venv/bin/python -m pip install -r requirements.txt
    ```
 
 3. Validate sample content:
